@@ -4,6 +4,8 @@
 
 A self-study workbook on number systems: converting between bases, complements, and signed binary addition with overflow. Three Jupyter notebooks explain each topic, walk through examples, and end with exercises whose answers are hidden until you open them. A small Python module, `numsys.py`, does the arithmetic and prints every step, so you can check your own working.
 
+**Open it:** https://colab.research.google.com/github/byafnan/number-systems-workbook/blob/main/01_base_conversion.ipynb (runs in your browser on Google Colab, no install)
+
 ## Notebooks
 
 | Notebook | Topic | Open |
