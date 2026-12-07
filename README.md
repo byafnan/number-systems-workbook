@@ -1,6 +1,6 @@
 # number-systems-workbook
 
-[![tests](https://github.com/afnanamirruddin/number-systems-workbook/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/number-systems-workbook/actions/workflows/tests.yml)
+[![tests](https://github.com/byafnan/number-systems-workbook/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/number-systems-workbook/actions/workflows/tests.yml)
 
 A self-study workbook on number systems: converting between bases, complements, and signed binary addition with overflow. Three Jupyter notebooks explain each topic, walk through examples, and end with exercises whose answers are hidden until you open them. A small Python module, `numsys.py`, does the arithmetic and prints every step, so you can check your own working.
 
@@ -8,9 +8,9 @@ A self-study workbook on number systems: converting between bases, complements, 
 
 | Notebook | Topic | Open |
 | --- | --- | --- |
-| `01_base_conversion.ipynb` | Bases 2 to 16, integer and fraction parts, repeating fractions, binary/octal/hex grouping | [Colab](https://colab.research.google.com/github/afnanamirruddin/number-systems-workbook/blob/main/01_base_conversion.ipynb) |
-| `02_complements.ipynb` | 1's and 2's complement, r's and (r-1)'s complement in any base, subtraction by adding | [Colab](https://colab.research.google.com/github/afnanamirruddin/number-systems-workbook/blob/main/02_complements.ipynb) |
-| `03_signed_addition_and_overflow.ipynb` | Adding in 1's complement (end-around carry) and 2's complement, carry vs overflow | [Colab](https://colab.research.google.com/github/afnanamirruddin/number-systems-workbook/blob/main/03_signed_addition_and_overflow.ipynb) |
+| `01_base_conversion.ipynb` | Bases 2 to 16, integer and fraction parts, repeating fractions, binary/octal/hex grouping | [Colab](https://colab.research.google.com/github/byafnan/number-systems-workbook/blob/main/01_base_conversion.ipynb) |
+| `02_complements.ipynb` | 1's and 2's complement, r's and (r-1)'s complement in any base, subtraction by adding | [Colab](https://colab.research.google.com/github/byafnan/number-systems-workbook/blob/main/02_complements.ipynb) |
+| `03_signed_addition_and_overflow.ipynb` | Adding in 1's complement (end-around carry) and 2's complement, carry vs overflow | [Colab](https://colab.research.google.com/github/byafnan/number-systems-workbook/blob/main/03_signed_addition_and_overflow.ipynb) |
 
 The notebooks are saved with their outputs, so you can read them on GitHub without running anything. In Colab, the first cell downloads `numsys.py` next to the notebook.
 
@@ -19,7 +19,7 @@ The notebooks are saved with their outputs, so you can read them on GitHub witho
 Python 3.10 or newer, no packages needed for `numsys.py` itself.
 
 ```
-git clone https://github.com/afnanamirruddin/number-systems-workbook
+git clone https://github.com/byafnan/number-systems-workbook
 cd number-systems-workbook
 jupyter notebook          # or open the .ipynb files in VS Code
 ```
